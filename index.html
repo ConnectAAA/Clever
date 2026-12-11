@@ -1,41 +1,80 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My Website</title>
-  <style>
-    /* Container to space out the 3 buttons */
-    .button-group {
-      display: flex;
-      gap: 15px;
-    }
-
-    /* Square button styling */
-    .button {
-      display: flex;
-      align-items: center;      /* Centers text vertically */
-      justify-content: center;  /* Centers text horizontally */
-      text-align: center;
-      width: 120px;             /* Must match height */
-      height: 120px;            /* Must match width */
-      background-color: #007BFF;
-      color: white;
-      text-decoration: none;
-      border-radius: 0;         /* Removes rounded corners */
-      font-family: sans-serif;
-    }
-
-    .button:hover {
-      background-color: #0056b3;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Links</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f01818; /* Red background */
+            color: #000000;
+        }
+        h1 {
+            font-size: 48px;
+            margin: 0 0 30px 0;
+            padding: 0 30px 5px 30px;
+            border-bottom: 5px solid #000000; /* Black underline */
+        }
+        .button-container {
+            display: flex;
+            flex-direction: column; /* Stacks buttons vertically */
+            gap: 20px;
+            width: 260px;
+            margin-bottom: 30px;
+        }
+        button {
+            width: 100%;
+            padding: 15px;
+            font-size: 22px;
+            color: #000000;
+            background-color: #ffffff; /* White background */
+            border: 3px solid #000000; /* Black outline */
+            border-radius: 0px;        /* Sharp corners */
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #e6e6e6;
+        }
+        .profile-footer {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .profile-footer img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border: 4px solid #000000; /* Square black border */
+            background-color: #ffffff;
+        }
+        .profile-footer span {
+            font-size: 28px;
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
 
-  <div class="button-group">
-    <a href="https://docs.google.com/document/d/1aLjXSwbel_KfitTlTG4u7gHS4pR81x7mtzSksk4emtM/edit?tab=t.0" class="button">MC 26.3</a>
-    <a href="https://docs.google.com/document/d/10YNj-v1RVwu5PokvVEqR-lUeJVqGuxU5GYuT9n5mhuI/edit?tab=t.0" class="button">MC 1.12</a>
-    <a href="https://docs.google.com/document/d/1xkoQBxoj3HvRJGuTBE4I_MHUcSBb4sWhR8y8pXKgvCs/edit?tab=t.0" class="button">FNAF 1</a>
-  </div>
+    <h1>ConnectAAA Git Games</h1>
+
+    <div class="button-container">
+        <button onclick="window.location.href='https://ConnectAAA.github.io/Clever-Amplify/
+';">MC 26.3</button>
+        <button onclick="window.location.href=' https://connectAAA.github.io/Google-Classroom/';">MC 1.12</button>
+        <button onclick="window.location.href=' ConnectAAA.github.io/Clever-StudySync/';">FNAF 1</button>
+    </div>
+
+    <div class="profile-footer">
+        <img src="profile.png" alt="Profile Image">
+        <span>@ConnectAAA</span>
+    </div>
 
 </body>
 </html>
