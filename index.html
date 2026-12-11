@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Game Hub</title>
-  <style> 
+  <style>
     body {
       background-color: #d90429;
       margin: 0;
@@ -12,12 +12,12 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: sans-serif;
     }
 
     .button-group {
       display: flex;
-      gap: 40px; /* Increased spacing between the buttons */
+      gap: 40px;
       justify-content: center;
       flex-wrap: wrap;
       padding: 20px;
@@ -30,39 +30,23 @@
       color: #d90429;
       text-decoration: none;
       font-size: 16px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      border-radius: 6px; /* Rectangular shape with slightly soft corners (use 0px for sharp 90-degree corners) */
+      font-weight: bold;
+      border-radius: 6px;
       box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
-      transition: all 0.25s ease;
     }
 
     .my-button:hover {
       background-color: #fff5f5;
       transform: translateY(-4px);
-      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.35);
-    }
-
-    .my-button:active {
-      transform: translateY(-1px);
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
     }
   </style>
 </head>
 <body>
 
   <div class="button-group">
-    <a href="https://github.com" class="my-button" target="_blank" rel="noopener noreferrer">
-      MC 26.3
-    </a>
-
-    <a href="https://github.com" class="my-button" target="_blank" rel="noopener noreferrer">
-      FNAF 1
-    </a>
-
-    <a href="https://github.com" class="my-button" target="_blank" rel="noopener noreferrer">
-      MC 1.12
-    </a>
+    <a href="https://github.com" class="my-button" target="_blank" rel="noopener noreferrer">MC 26.3</a>
+    <a href="https://github.com" class="my-button" target="_blank" rel="noopener noreferrer">FNAF 1</a>
+    <a href="https://github.com" class="my-button" target="_blank" rel="noopener noreferrer">MC 1.12</a>
   </div>
 
 </body>
